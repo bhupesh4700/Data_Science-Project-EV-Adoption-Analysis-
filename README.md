@@ -33,11 +33,6 @@ This project analyzes Electric Vehicle (EV) adoption trends using real-world gov
 - Few manufacturers dominate the market
 - Electric range varies significantly
 
-## 🔗 Project Link
-(Add your notebook / link here)
-
-## 📸 Sample Visualizations
-(Add screenshots if you want)
 
 ---
 ⭐ If you like this project, give it a star!
